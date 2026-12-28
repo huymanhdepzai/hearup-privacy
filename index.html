@@ -37,7 +37,7 @@
 <!-- ============================== TIẾNG VIỆT ============================== -->
 <section class="lang" id="vi" lang="vi">
 <h2>Tóm tắt</h2>
-<p class="note">HearUp xử lý âm thanh <strong>ngay trên điện thoại của bạn</strong>. Ứng dụng <strong>không ghi âm, không lưu âm thanh, không có tài khoản, không có quảng cáo, không có công cụ phân tích</strong>. Quyền truy cập Internet chỉ phục vụ việc thanh toán qua Google Play. Chúng tôi không bán hay chia sẻ dữ liệu cá nhân của bạn.</p>
+<p class="note">HearUp xử lý âm thanh <strong>ngay trên điện thoại của bạn</strong>. Ứng dụng <strong>không ghi âm, không lưu âm thanh, không có tài khoản</strong>. Bản miễn phí có quảng cáo của Google AdMob; bản Premium không có quảng cáo. Internet chỉ dùng cho quảng cáo và việc thanh toán qua Google Play. Âm thanh, phụ đề và kết quả Nghe thử không bao giờ được dùng cho quảng cáo.</p>
 
 <h2>1. Về chính sách này</h2>
 <p>Chính sách này giải thích HearUp ("ứng dụng", "chúng tôi") dùng những quyền gì trên điện thoại, dữ liệu nào được lưu và lưu ở đâu. HearUp là ứng dụng khuếch đại âm thanh qua tai nghe. Ứng dụng không phải thiết bị y tế và không dùng để chẩn đoán.</p>
@@ -49,7 +49,7 @@
   <tr><td>Dịch vụ nền micro (FOREGROUND_SERVICE, FOREGROUND_SERVICE_MICROPHONE)</td><td>Giữ việc nghe tiếp tục khi bạn tắt màn hình. Khi đang nghe, hệ thống luôn hiện thông báo để bạn biết micro đang được dùng và có thể tạm dừng.</td></tr>
   <tr><td>Thông báo (POST_NOTIFICATIONS)</td><td>Hiện thông báo điều khiển phiên nghe nói trên.</td></tr>
   <tr><td>Thiết bị Bluetooth lân cận (BLUETOOTH_CONNECT)</td><td>Nhận biết thiết bị đang kết nối là tai nghe hay loa, để ứng dụng chỉ phát qua tai nghe và tránh hú rít qua loa ngoài. Ứng dụng không tìm kiếm thiết bị và không xác định vị trí của bạn.</td></tr>
-  <tr><td>Thanh toán và mạng (com.android.vending.BILLING, INTERNET, ACCESS_NETWORK_STATE)</td><td>Do thư viện Google Play Billing yêu cầu, để xử lý giao dịch mua trong ứng dụng (nếu có) qua Google Play. Không dùng để gửi âm thanh, phụ đề hay kết quả Nghe thử.</td></tr>
+  <tr><td>Thanh toán và mạng (com.android.vending.BILLING, INTERNET, ACCESS_NETWORK_STATE)</td><td>Để xử lý giao dịch mua trong ứng dụng qua Google Play và để tải quảng cáo của Google AdMob trong bản miễn phí. Không dùng để gửi âm thanh, phụ đề hay kết quả Nghe thử.</td></tr>
 </table>
 <p>Bạn có thể thu hồi quyền micro, thông báo và thiết bị lân cận bất kỳ lúc nào trong Cài đặt của Android. Các quyền còn lại được Android tự động cấp khi cài đặt. Khi đó, những chức năng cần quyền tương ứng sẽ ngừng hoạt động.</p>
 
@@ -71,15 +71,16 @@
 </ul>
 <p>Bản thân HearUp không gửi âm thanh hay văn bản phụ đề cho chúng tôi hoặc cho bên thứ ba nào khác.</p>
 
-<h2>5. Thanh toán và chia sẻ dữ liệu</h2>
+<h2>5. Quảng cáo, thanh toán và chia sẻ dữ liệu</h2>
+<p><strong>Quảng cáo.</strong> Từ phiên bản 1.0.4, bản miễn phí hiện quảng cáo do Google AdMob cung cấp. Để hiển thị, đo lường quảng cáo và chống gian lận, AdMob có thể thu thập địa chỉ IP (có thể dùng để ước tính vị trí chung), tương tác với quảng cáo, dữ liệu chẩn đoán và mã định danh thiết bị hoặc ứng dụng. HearUp không xin quyền dùng ID quảng cáo của Android. Tại những nơi pháp luật yêu cầu (như châu Âu, Vương quốc Anh, Thụy Sĩ), ứng dụng hỏi bạn đồng ý trước, và bạn có thể đổi lựa chọn trong Cài đặt. Xem <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">cách Google sử dụng dữ liệu</a>. Người dùng Premium không thấy quảng cáo.</p>
 <p><strong>Thanh toán qua Google Play.</strong> Nếu bạn mua hàng trong ứng dụng, Google Play xử lý giao dịch. Chúng tôi không nhận được số thẻ hay thông tin tài khoản thanh toán của bạn; chúng tôi chỉ có thể nhận từ Google thông tin về giao dịch, như mã đơn hàng, sản phẩm đã mua và trạng thái giao dịch, để cung cấp tính năng đã mua và hỗ trợ bạn. Thư viện Google Play Billing cũng có thể gửi cho Google dữ liệu kỹ thuật về hoạt động của chính thư viện. Google xử lý các dữ liệu này theo <a href="https://policies.google.com/privacy" rel="noopener">Chính sách quyền riêng tư của Google</a>.</p>
-<p>Chúng tôi không bán, cho thuê hay chia sẻ dữ liệu của bạn. Ứng dụng không có quảng cáo, công cụ phân tích hay thư viện theo dõi của bên thứ ba. Ngoài việc thanh toán nêu trên và dịch vụ nhận dạng giọng nói ở mục 4, dữ liệu chỉ rời điện thoại khi <strong>chính bạn chủ động</strong> sao chép hoặc chia sẻ (ví dụ chia sẻ thông tin kỹ thuật hay nhật ký để được hỗ trợ). Khi đó bạn tự chọn ứng dụng nhận và người nhận.</p>
+<p>Chúng tôi không bán hay cho thuê dữ liệu của bạn. Ngoài quảng cáo và việc thanh toán nêu trên và dịch vụ nhận dạng giọng nói ở mục 4, dữ liệu chỉ rời điện thoại khi <strong>chính bạn chủ động</strong> sao chép hoặc chia sẻ (ví dụ chia sẻ thông tin kỹ thuật hay nhật ký để được hỗ trợ). Khi đó bạn tự chọn ứng dụng nhận và người nhận.</p>
 
 <h2>6. Trẻ em</h2>
 <p>HearUp không hướng tới trẻ em dưới 13 tuổi và không cố ý thu thập dữ liệu của trẻ em.</p>
 
 <h2>7. Bảo mật</h2>
-<p>Dữ liệu nằm trong vùng lưu trữ riêng của ứng dụng, được Android bảo vệ khỏi các ứng dụng khác. Kết nối mạng trong ứng dụng chỉ do thư viện Google Play Billing thực hiện, phục vụ việc thanh toán nêu ở mục 5.</p>
+<p>Dữ liệu nằm trong vùng lưu trữ riêng của ứng dụng, được Android bảo vệ khỏi các ứng dụng khác. Kết nối mạng trong ứng dụng chỉ do các thư viện quảng cáo và thanh toán của Google thực hiện, như nêu ở mục 5.</p>
 
 <h2>8. Thay đổi chính sách</h2>
 <p>Khi chính sách thay đổi, chúng tôi sẽ cập nhật trang này và ngày hiệu lực ở đầu trang. Nếu thay đổi làm khác đi cách dữ liệu được xử lý, chúng tôi sẽ thông báo trong ứng dụng hoặc trên trang Google Play.</p>
@@ -91,7 +92,7 @@
 <!-- ============================== ENGLISH ============================== -->
 <section class="lang" id="en" lang="en">
 <h2>Summary</h2>
-<p class="note">HearUp processes sound <strong>on your phone</strong>. The app <strong>does not record or store audio, has no accounts, no ads and no analytics</strong>. Internet access is used only for payments through Google Play. We do not sell or share your personal data.</p>
+<p class="note">HearUp processes sound <strong>on your phone</strong>. The app <strong>does not record or store audio and has no accounts</strong>. The free version shows ads from Google AdMob; Premium has no ads. Internet access is used only for ads and for payments through Google Play. Audio, captions and hearing check results are never used for ads.</p>
 
 <h2>1. About this policy</h2>
 <p>This policy explains which phone permissions HearUp ("the app", "we") uses, what data is stored and where. HearUp amplifies sound through headphones. It is not a medical device and is not intended for diagnosis.</p>
@@ -103,7 +104,7 @@
   <tr><td>Microphone foreground service (FOREGROUND_SERVICE, FOREGROUND_SERVICE_MICROPHONE)</td><td>Keeps listening running when the screen is off. While listening, a notification is always shown so you know the microphone is in use and can pause it.</td></tr>
   <tr><td>Notifications (POST_NOTIFICATIONS)</td><td>Shows the listening control notification described above.</td></tr>
   <tr><td>Nearby Bluetooth devices (BLUETOOTH_CONNECT)</td><td>Tells whether the connected device is headphones or a speaker, so the app only plays through headphones and avoids feedback through speakers. The app does not scan for devices or determine your location.</td></tr>
-  <tr><td>Billing and network (com.android.vending.BILLING, INTERNET, ACCESS_NETWORK_STATE)</td><td>Required by the Google Play Billing library to process in-app purchases (if offered) through Google Play. Not used to send audio, captions or hearing check results.</td></tr>
+  <tr><td>Billing and network (com.android.vending.BILLING, INTERNET, ACCESS_NETWORK_STATE)</td><td>To process in-app purchases through Google Play and to load Google AdMob ads in the free version. Not used to send audio, captions or hearing check results.</td></tr>
 </table>
 <p>You can revoke the microphone, notification and nearby devices permissions at any time in Android Settings. Android grants the others automatically at installation. The features that need them will then stop working.</p>
 
@@ -125,15 +126,16 @@
 </ul>
 <p>HearUp itself never sends audio or caption text to us or to any other third party.</p>
 
-<h2>5. Payments and data sharing</h2>
+<h2>5. Ads, payments and data sharing</h2>
+<p><strong>Ads.</strong> From version 1.0.4, the free version shows ads provided by Google AdMob. To show and measure ads and prevent fraud, AdMob may collect your IP address (which may be used to estimate your general location), your interactions with ads, diagnostic data and device or app identifiers. HearUp does not request access to the Android advertising ID. Where the law requires it (such as Europe, the UK and Switzerland), the app asks for your consent first, and you can change your choice in Settings. See <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how Google uses data</a>. Premium users see no ads.</p>
 <p><strong>Payments through Google Play.</strong> If you make an in-app purchase, Google Play processes the transaction. We do not receive your card number or payment account details; we may only receive transaction information from Google, such as the order ID, the product purchased and the transaction status, to provide what you bought and to support you. The Google Play Billing library may also send Google technical data about its own operation. Google handles this data under the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.</p>
-<p>We do not sell, rent or share your data. The app contains no advertising, analytics or third-party tracking libraries. Apart from the payments described above and the speech recognition service in section 4, data leaves your phone only when <strong>you choose</strong> to copy or share it (for example, sharing technical information or a log to get support). You choose the receiving app and recipient.</p>
+<p>We do not sell or rent your data. Apart from the ads and payments described above and the speech recognition service in section 4, data leaves your phone only when <strong>you choose</strong> to copy or share it (for example, sharing technical information or a log to get support). You choose the receiving app and recipient.</p>
 
 <h2>6. Children</h2>
 <p>HearUp is not directed at children under 13 and does not knowingly collect data from children.</p>
 
 <h2>7. Security</h2>
-<p>Data is kept in the app's private storage, which Android protects from other apps. Network connections in the app are made only by the Google Play Billing library, for the payments described in section 5.</p>
+<p>Data is kept in the app's private storage, which Android protects from other apps. Network connections in the app are made only by the Google ads and billing libraries, as described in section 5.</p>
 
 <h2>8. Changes</h2>
 <p>If this policy changes, we will update this page and the effective date at the top. If a change affects how data is handled, we will announce it in the app or on the Google Play listing.</p>
